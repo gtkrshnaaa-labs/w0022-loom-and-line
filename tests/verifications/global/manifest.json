@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:15:26.237835Z",
+  "project": "Loom & Line Handwoven Textiles",
+  "packages": [
+    {
+      "id": "task-002-loom-and-line",
+      "path": "tasks/task-002-loom-and-line",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "0cea3bce868b588ecd5593f5aee697e67be792547420a6d8c56294cda773bdcc"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "7a7b4466674f9d3268cc3516e1e482a404bfb88ebd07e5570684669ba715b570"
+}
